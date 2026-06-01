@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local env/secrets
+.env
+.env.*
+!.env.example
+
+# OS/editor/logs
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Build/package artifacts
+*.tar.gz
+*.zip

@@ -1,0 +1,89 @@
+booking_id,client_name,contact_number,email,booking_date,service,status,notes
+BK-10000,Maria Davis,+1 (275) 748-2542,maria.davis1@gmail.com,2026-05-24,Massage,confirmed,VIP client
+BK-10001,Michael Brown,+1 (272) 446-2486,michael.brown1@clientmail.com,2026-06-05,Yoga Class,confirmed,
+BK-10002,Chris Smith,+1 (251) 426-1763,chris.smith22@clientmail.com,2026-06-05,Tax Advisory,confirmed,Prefers morning
+BK-10003,Kevin Davis,+1 (785) 515-3961,kevin.davis22@gmail.com,2026-05-07,Massage,completed,VIP client
+BK-10004,Robert Miller,+1 (778) 261-4374,robert.miller22@gmail.com,2026-06-01,Photo Session,cancelled,Needs follow up
+BK-10005,Maria Hall,+1 (571) 506-5070,maria.hall22@clientmail.com,2026-05-12,Photo Session,confirmed,
+BK-10006,Noah Taylor,+1 (552) 946-8353,noah.taylor22@clientmail.com,2026-05-19,Massage,confirmed,
+BK-10007,Ethan Walker,+1 (356) 700-7909,ethan.walker@example.com,2026-05-03,Photo Session,confirmed,Prefers morning
+BK-10008,Maria Martin,+1 (794) 667-2126,maria.martin22@clientmail.com,2026-05-06,Dental Cleaning,confirmed,
+BK-10009,Michael Taylor,+1 (492) 933-7320,bad-email,2026-06-12,Dental Cleaning,confirmed,Needs follow up
+BK-10010,Robert Wilson,+1 (706) 260-4575,robert.wilson22@gmail.com,2026-05-19,Haircut,confirmed,Needs follow up
+BK-10011,Linda Young,+1 (660) 611-5552,linda.young@outlook.com,2026-05-09,Tax Advisory,confirmed,Prefers morning
+BK-10012,Kevin Martin,N/A,kevin.martin22@clientmail.com,2026-05-12,Haircut,confirmed,VIP client
+BK-10013,Sarah Young,+1 (470) 488-1067,sarah.young22@outlook.com,2026-05-10,Yoga Class,cancelled,Prefers morning
+BK-10014,Sophia Moore,+1 (668) 998-7428,sophia.moore@gmail.com,2026-05-26,Yoga Class,confirmed,
+BK-10015,Olivia Lee,+1 (269) 413-8219,olivia.lee@outlook.com,2026-05-11,Consultation,confirmed,
+BK-10016,Daniel Johnson,+1 (750) 303-6957,daniel.johnson22@outlook.com,2026-06-09,Consultation,confirmed,VIP client
+BK-10017,Sophia Lee,+1 (556) 816-6966,sophia.lee@example.com,2026-05-31,Consultation,confirmed,Needs follow up
+BK-10018,Nina Young,+1 (288) 347-2674,nina.young1@example.com,2026-05-22,Photo Session,confirmed,Needs follow up
+BK-10019,David Johnson,+1 (351) 906-9899,david.johnson@example.com,2026-05-02,Tax Advisory,cancelled,Prefers morning
+BK-10020,Jessica Thomas,+1 (372) 564-4650,jessica.thomas22@example.com,2026-06-04,Massage,cancelled,Prefers morning
+BK-10021,Chris Garcia,+1 (958) 432-4275,chris.garcia@clientmail.com,2026-06-03,Yoga Class,confirmed,
+BK-10022,Sarah Thomas,+1 (399) 909-6640,sarah.thomas1@example.com,2026-05-29,Tax Advisory,confirmed,Prefers morning
+BK-10023,Jessica Anderson,+1 (682) 401-6533,jessica.anderson@outlook.com,2026-05-14,Yoga Class,completed,
+BK-10024,Olivia Martin,+1 (877) 322-7365,olivia.martin22@gmail.com,2026-06-15,Tax Advisory,confirmed,Needs follow up
+BK-10025,David Walker,+1 (289) 939-7485,bad-email,2026-05-30,Yoga Class,confirmed,VIP client
+BK-10026,David Davis,+1 (805) 676-3394,david.davis@outlook.com,2026-06-09,Tax Advisory,completed,Needs follow up
+BK-10027,Robert Davis,+1 (222) 214-2683,robert.davis22@outlook.com,2026-06-03,Photo Session,confirmed,Needs follow up
+BK-10028,Amanda Garcia,+1 (418) 499-9211,amanda.garcia@example.com,2026-05-16,Tax Advisory,completed,Prefers morning
+BK-10029,Ashley Walker,+1 (958) 562-8506,ashley.walker@gmail.com,2026-06-12,Massage,cancelled,Needs follow up
+BK-10030,Ethan Davis,+1 (737) 722-1306,ethan.davis22@outlook.com,2026-05-29,Tax Advisory,confirmed,
+BK-10031,Emily Wilson,+1 (834) 942-2971,emily.wilson@clientmail.com,2026-06-05,Consultation,confirmed,Needs follow up
+BK-10032,Daniel Smith,+1 (484) 243-2601,daniel.smith@outlook.com,2026-06-02,Yoga Class,cancelled,
+BK-10033,Jessica Hall,+1 (910) 483-8411,jessica.hall1@outlook.com,2026-06-02,Massage,confirmed,VIP client
+BK-10034,Ethan Thomas,+1 (659) 340-7826,ethan.thomas22@outlook.com,2026-05-08,Yoga Class,confirmed,Prefers morning
+BK-10035,Jessica Anderson,+1 (418) 885-5960,jessica.anderson1@gmail.com,2026-05-08,Tax Advisory,confirmed,Prefers morning
+BK-10036,Emily Thomas,+1 (425) 964-2542,emily.thomas@clientmail.com,2026-05-26,Yoga Class,confirmed,VIP client
+BK-10037,David Walker,+1 (548) 631-4207,david.walker22@clientmail.com,2026-05-23,Dental Cleaning,confirmed,Prefers morning
+BK-10038,Sarah Moore,+1 (652) 920-1296,sarah.moore22@clientmail.com,2026-05-25,Dental Cleaning,cancelled,Prefers morning
+BK-10039,Ethan Brown,+1 (308) 286-5351,ethan.brown@outlook.com,2026-05-18,Consultation,confirmed,Prefers morning
+BK-10040,Emily Walker,+1 (616) 352-9791,emily.walker22@example.com,2026-06-02,Massage,confirmed,Prefers morning
+BK-10041,Jessica Thomas,N/A,jessica.thomas@outlook.com,2026-05-02,Photo Session,confirmed,Prefers morning
+BK-10042,Jessica Anderson,+1 (325) 664-1189,jessica.anderson@example.com,2026-05-22,Massage,confirmed,Prefers morning
+BK-10043,Sophia Davis,+1 (313) 365-5290,sophia.davis@outlook.com,2026-05-04,Haircut,confirmed,Prefers morning
+BK-10044,James Garcia,+1 (713) 888-3914,james.garcia1@clientmail.com,2026-05-18,Dental Cleaning,confirmed,Prefers morning
+BK-10045,Michael Johnson,+1 (727) 686-5025,michael.johnson@outlook.com,2026-05-29,Consultation,confirmed,Needs follow up
+BK-10046,Grace Lee,+1 (905) 420-4761,grace.lee22@example.com,2026-05-22,Haircut,confirmed,Needs follow up
+BK-10047,Robert Smith,+1 (273) 840-5187,robert.smith@gmail.com,2026-05-28,Haircut,confirmed,
+BK-10048,Linda Taylor,+1 (910) 500-1741,linda.taylor22@outlook.com,2026-05-30,Haircut,confirmed,Prefers morning
+BK-10049,Nina Johnson,+1 (537) 760-6300,nina.johnson1@example.com,2026-05-16,Consultation,confirmed,VIP client
+BK-10050,Robert Wilson,+1 (591) 285-8776,robert.wilson@example.com,2026-05-18,Massage,confirmed,VIP client
+BK-10051,Ethan Johnson,+1 (292) 347-7545,bad-email,2026-06-07,Consultation,confirmed,
+BK-10052,James Taylor,+1 (287) 799-9670,james.taylor22@outlook.com,2026-05-10,Photo Session,completed,Needs follow up
+BK-10053,Maria Young,+1 (942) 833-3371,maria.young@example.com,2026-05-03,Tax Advisory,cancelled,Needs follow up
+BK-10054,Ethan Davis,+1 (903) 798-4767,ethan.davis22@gmail.com,2026-05-06,Consultation,confirmed,VIP client
+BK-10055,Robert Miller,+1 (772) 251-1308,robert.miller1@clientmail.com,2026-06-10,Massage,confirmed,Needs follow up
+BK-10056,Ashley Johnson,+1 (967) 715-9768,ashley.johnson1@gmail.com,2026-05-06,Photo Session,cancelled,
+BK-10057,Olivia Thomas,+1 (441) 946-4362,olivia.thomas@example.com,2026-05-15,Photo Session,confirmed,Needs follow up
+BK-10058,Linda Brown,+1 (986) 247-4248,linda.brown1@example.com,2026-05-05,Massage,confirmed,Prefers morning
+BK-10059,Ashley Taylor,+1 (213) 693-1993,ashley.taylor22@outlook.com,2026-06-01,Dental Cleaning,confirmed,VIP client
+BK-10060,Olivia Taylor,+1 (676) 677-8640,olivia.taylor22@example.com,2026-05-08,Massage,confirmed,Prefers morning
+BK-10061,Jessica Young,+1 (670) 278-9300,jessica.young@example.com,2026-05-29,Dental Cleaning,confirmed,VIP client
+BK-10062,Amanda Brown,+1 (346) 965-9586,amanda.brown22@gmail.com,2026-05-17,Dental Cleaning,confirmed,Prefers morning
+BK-10063,Daniel Martin,+1 (698) 603-1406,daniel.martin@clientmail.com,2026-05-11,Consultation,confirmed,Needs follow up
+BK-10064,Linda Taylor,+1 (627) 552-7162,linda.taylor22@outlook.com,2026-05-21,Consultation,confirmed,
+BK-10065,Maria Moore,+1 (401) 930-1192,maria.moore1@gmail.com,2026-05-19,Dental Cleaning,confirmed,
+BK-10066,Linda Lee,+1 (570) 638-5508,linda.lee22@gmail.com,2026-05-04,Dental Cleaning,confirmed,
+BK-10067,James Davis,+1 (647) 723-6170,james.davis@example.com,2026-05-13,Tax Advisory,confirmed,Needs follow up
+BK-10068,Sarah Lee,+1 (937) 282-1810,sarah.lee22@outlook.com,2026-05-27,Yoga Class,completed,VIP client
+BK-10069,James Young,+1 (375) 683-7797,james.young@outlook.com,2026-05-22,Dental Cleaning,confirmed,Prefers morning
+BK-10070,Ashley Lee,+1 (509) 694-7461,ashley.lee22@outlook.com,2026-05-08,Haircut,confirmed,
+BK-10071,Amanda Young,+1 (664) 540-8372,amanda.young22@outlook.com,2026-05-28,Haircut,cancelled,VIP client
+BK-10072,Chris Brown,+1 (770) 293-6231,chris.brown@example.com,2026-05-16,Dental Cleaning,confirmed,VIP client
+BK-10073,Sarah Walker,+1 (964) 736-4440,sarah.walker1@clientmail.com,2026-05-25,Dental Cleaning,confirmed,
+BK-10074,Olivia Thomas,+1 (329) 903-9247,olivia.thomas22@example.com,2026-06-03,Photo Session,confirmed,
+BK-10075,Ashley Anderson,+1 (862) 656-8075,ashley.anderson1@clientmail.com,2026-05-20,Tax Advisory,confirmed,VIP client
+BK-10076,Michael Walker,+1 (802) 701-1002,michael.walker22@clientmail.com,2026-05-05,Yoga Class,cancelled,Needs follow up
+BK-10077,Nina Anderson,+1 (359) 355-9558,nina.anderson@outlook.com,2026-06-13,Consultation,confirmed,
+BK-10078,Grace Smith,+1 (439) 783-1615,grace.smith@outlook.com,2026-06-11,Photo Session,confirmed,VIP client
+BK-10079,Ashley Walker,+1 (302) 272-5920,ashley.walker22@gmail.com,2026-06-03,Massage,confirmed,Needs follow up
+BK-20000,Maria Martin,+1 (794) 667-2126,maria.martin22@clientmail.com,2026-06-20,Dental Cleaning,confirmed,
+BK-20001,Ethan Walker,+1 (356) 700-7909,ethan.walker@example.com,2026-06-21,Photo Session,confirmed,Prefers morning
+BK-20002,David Walker,+1 (289) 939-7485,bad-email,2026-06-22,Yoga Class,confirmed,VIP client
+BK-20003,David Johnson,+1 (351) 906-9899,david.johnson@example.com,2026-06-23,Tax Advisory,cancelled,Prefers morning
+BK-20004,Maria Davis,+1 (275) 748-2542,maria.davis1@gmail.com,2026-06-24,Massage,confirmed,VIP client
+BK-20005,Maria Davis,+1 (275) 748-2542,maria.davis1@gmail.com,2026-06-25,Massage,confirmed,VIP client
+BK-20006,Sophia Lee,+1 (556) 816-6966,sophia.lee@example.com,2026-06-26,Consultation,confirmed,Needs follow up
+BK-20007,Michael Taylor,+1 (492) 933-7320,bad-email,2026-06-27,Dental Cleaning,confirmed,Needs follow up

@@ -1,0 +1,8 @@
+source_row,booking_id,client_name,contact_number,email,issues
+11,BK-10009,Michael Taylor,+14929337320,bad-email,invalid_email
+14,BK-10012,Kevin Martin,,kevin.martin22@clientmail.com,missing_or_invalid_phone
+27,BK-10025,David Walker,+12899397485,bad-email,invalid_email
+43,BK-10041,Jessica Thomas,,jessica.thomas@outlook.com,missing_or_invalid_phone
+53,BK-10051,Ethan Johnson,+12923477545,bad-email,invalid_email
+84,BK-20002,David Walker,+12899397485,bad-email,invalid_email
+89,BK-20007,Michael Taylor,+14929337320,bad-email,invalid_email
